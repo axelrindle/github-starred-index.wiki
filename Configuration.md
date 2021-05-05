@@ -62,8 +62,20 @@ Configuration is done using environment variables. The following variables are a
 
 ## Server
 
-### ``
-### ``
-### ``
+### `HTTP_LOGGING_ENABLED`
+
+**Default value**: `true`
+
+### `HTTP_LOGGING_FORMAT`
+
+**Default value**: `short`
+
+### `HTTPS_CERTIFICATE_FILE`
+### `HTTPS_CERTIFICATE_KEY`
 
 ## Scheduler
+
+### `SCHEDULER_UPDATE_INDEX_INTERVAL`
+> Defines the cron interval at which the repository index should be updated.
+
+**Default value**: `0 * * * *` (hourly)
