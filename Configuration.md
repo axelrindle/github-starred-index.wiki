@@ -63,12 +63,16 @@ Configuration is done using environment variables. The following variables are a
 ## Server
 
 ### `HTTP_LOGGING_ENABLED`
+> Whether to log HTTP requests.
 
 **Default value**: `true`
 
 ### `HTTP_LOGGING_FORMAT`
+> Defines the log format for HTTP request logging.
 
 **Default value**: `short`
+
+[See here](https://github.com/expressjs/morgan#predefined-formats) for available values.
 
 ### `HTTPS_CERTIFICATE_FILE`
 ### `HTTPS_CERTIFICATE_KEY`
