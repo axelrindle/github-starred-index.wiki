@@ -31,7 +31,7 @@ Configuration is done using environment variables. The following variables are a
 
 **Default value**: `8080`
 
-### `APP_URL` _required_
+### `APP_URL`
 > The absolute URL the app will be reachable on. Using a HTTPS protocol will make the server listen on HTTPS.
 
 **Default value**: `http://${APP_HOST}:${APP_PORT}`
